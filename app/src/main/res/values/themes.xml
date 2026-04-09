@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SequentialCalculator" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#1DD1A1</item>
+        <item name="colorPrimaryVariant">#10ac84</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">#FF9F43</item>
+        <item name="colorSecondaryVariant">#ee5253</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+    </style>
+
+    <style name="CalcBtn">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:background">@drawable/button_bg</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="CalcBtn.Number" parent="CalcBtn">
+        <item name="android:backgroundTint">#FFFFFF</item>
+        <item name="android:textColor">#2D3436</item>
+    </style>
+
+    <style name="CalcBtn.Action" parent="CalcBtn">
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="CalcBtn.Small" parent="CalcBtn">
+        <item name="android:backgroundTint">#DFE6E9</item>
+        <item name="android:textColor">#636E72</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+</resources>
